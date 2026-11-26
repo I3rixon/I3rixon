@@ -106,6 +106,12 @@ Backend systems, PHP development, and long-term enterprise web projects.
 
 ## Certifications
 
+- 🎓 **[AI Agents & Workflows - The Practical Guide](https://ude.my/UC-f3247347-e307-4094-b672-7dc32f601188)**  
+  Udemy · Nov 2026 · 6.5 hours  
+  Instructors: Maximilian Schwarzmüller
+
+  [<img src="assets/certificates/udemy-ai-agents-workflows.jpg" alt="Udemy certificate: AI Agents & Workflows - The Practical Guide" width="500">](https://ude.my/UC-f3247347-e307-4094-b672-7dc32f601188)
+
 - 🎓 **[NodeJS - The Complete Guide (MVC, REST APIs, GraphQL, Deno)](https://ude.my/UC-a86e03f5-a0f2-447c-b2c9-51071c29ce5b)**  
   Udemy · Nov 2026 · 40.5 hours  
   Instructors: Academind by Maximilian Schwarzmüller, Maximilian Schwarzmüller
